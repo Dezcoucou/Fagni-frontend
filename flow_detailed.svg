@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 320">
+<style>.b{fill:#0a6cff}.o{fill:#ff7a1a}.box{fill:#fff;stroke:#e5e7eb;rx:12;ry:12}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="20" y="30" width="160" height="90" class="box"/><path d="M180 75h40" stroke="#0a6cff" stroke-width="3" fill="none"/><polygon points="220,75 212,80 212,70" class="b"/>
+<rect x="230" y="30" width="160" height="90" class="box"/><path d="M390 75h40" stroke="#0a6cff" stroke-width="3" fill="none"/><polygon points="430,75 422,80 422,70" class="b"/>
+<rect x="440" y="30" width="160" height="90" class="box"/><path d="M600 75h40" stroke="#ff7a1a" stroke-width="3" fill="none"/><polygon points="640,75 632,80 632,70" class="o"/>
+<rect x="650" y="30" width="160" height="90" class="box"/><path d="M810 75h40" stroke="#ff7a1a" stroke-width="3" fill="none"/><polygon points="850,75 842,80 842,70" class="o"/>
+<rect x="860" y="30" width="160" height="90" class="box"/><path d="M1020 75h40" stroke="#0a6cff" stroke-width="3" fill="none"/><polygon points="1060,75 1052,80 1052,70" class="b"/>
+<rect x="1070" y="30" width="90" height="90" class="box"/>
+<rect x="20" y="180" width="160" height="90" class="box"/>
+</svg>
